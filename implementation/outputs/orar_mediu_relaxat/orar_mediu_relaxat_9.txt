@@ -1,0 +1,40 @@
+S-a ajuns in stare finala? True
+Numarul de restart-uri: 0
+Timpul de executie total: 6.5306556224823
+Numarul minim de conflicte soft incalcate: 0
+Numarul total de iteratii: 4
+Numar total de stari create: 7248
+Numar mediu de stari create per iteratie: 1812
+
+|           Interval           |             Luni             |             Marti            |           Miercuri           |              Joi             |            Vineri            |
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+|            8 - 10            |      PL : (ED038 - RE)       |      PL : (ED038 - RE)       |      MS : (ED038 - IG)       |      ED038 - goala           |      ED038 - goala           |
+|                              |      MS : (ED041 - CA)       |      ED041 - goala           |      ED041 - goala           |      ED041 - goala           |      ED041 - goala           |
+|                              |      ED069 - goala           |      SOC : (ED069 - IC)      |      ED069 - goala           |      PL : (ED069 - CA)       |      ED069 - goala           |
+|                              |      MS : (PR011 - IC)       |      PL : (PR011 - MA2)      |      AA : (PR011 - MA)       |      MS : (PR011 - IG)       |      SOC : (PR011 - MA)      |
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+|            10 - 12           |      ED038 - goala           |      ED038 - goala           |      MS : (ED038 - CA)       |      AA : (ED038 - SA)       |      ED038 - goala           |
+|                              |      ED041 - goala           |      ED041 - goala           |      ED041 - goala           |      AA : (ED041 - MA2)      |      ED041 - goala           |
+|                              |      PL : (ED069 - RE)       |      ED069 - goala           |      SOC : (ED069 - SA)      |      ED069 - goala           |      SOC : (ED069 - IC)      |
+|                              |      MS : (PR011 - CA)       |      PL : (PR011 - MA2)      |      SOC : (PR011 - MA)      |      AA : (PR011 - EV)       |      SOC : (PR011 - MA)      |
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+|            12 - 14           |      AA : (ED038 - SA)       |      ED038 - goala           |      ED038 - goala           |      MS : (ED038 - IG)       |      SOC : (ED038 - DA)      |
+|                              |      ED041 - goala           |      SOC : (ED041 - IG)      |      MS : (ED041 - CA)       |      SOC : (ED041 - RA)      |      ED041 - goala           |
+|                              |      SOC : (ED069 - DA)      |      AA : (ED069 - PC)       |      ED069 - goala           |      ED069 - goala           |      ED069 - goala           |
+|                              |      PR011 - goala           |      PR011 - goala           |      PR011 - goala           |      MS : (PR011 - CA)       |      AA : (PR011 - EV)       |
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+|            14 - 16           |      ED038 - goala           |      AA : (ED038 - MA)       |      PL : (ED038 - MA2)      |      AA : (ED038 - CF)       |      ED038 - goala           |
+|                              |      SOC : (ED041 - CF)      |      MS : (ED041 - IG)       |      ED041 - goala           |      SOC : (ED041 - DA)      |      MS : (ED041 - RA2)      |
+|                              |      SOC : (ED069 - MP)      |      AA : (ED069 - MA2)      |      SOC : (ED069 - CF)      |      ED069 - goala           |      PL : (ED069 - RE)       |
+|                              |      PL : (PR011 - RE)       |      PR011 - goala           |      PR011 - goala           |      PL : (PR011 - RE)       |      AA : (PR011 - MA)       |
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+|            16 - 18           |      PL : (ED038 - RE)       |      ED038 - goala           |      SOC : (ED038 - MP)      |      AA : (ED038 - PD)       |      ED038 - goala           |
+|                              |      ED041 - goala           |      ED041 - goala           |      SOC : (ED041 - MA)      |      AA : (ED041 - RA2)      |      ED041 - goala           |
+|                              |      ED069 - goala           |      AA : (ED069 - CF)       |      ED069 - goala           |      ED069 - goala           |      ED069 - goala           |
+|                              |      PR011 - goala           |      PL : (PR011 - CA)       |      AA : (PR011 - SA)       |      PR011 - goala           |      SOC : (PR011 - SA)      |
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+|            18 - 20           |      ED038 - goala           |      ED038 - goala           |      ED038 - goala           |      ED038 - goala           |      SOC : (ED038 - SA)      |
+|                              |      ED041 - goala           |      ED041 - goala           |      MS : (ED041 - RA2)      |      AA : (ED041 - DA)       |      ED041 - goala           |
+|                              |      ED069 - goala           |      ED069 - goala           |      ED069 - goala           |      SOC : (ED069 - SA)      |      MS : (ED069 - IG)       |
+|                              |      PL : (PR011 - MA2)      |      MS : (PR011 - IG)       |      PL : (PR011 - MA2)      |      MS : (PR011 - RA2)      |      PR011 - goala           |
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
